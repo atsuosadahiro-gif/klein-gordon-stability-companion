@@ -1,0 +1,20 @@
+{
+  "title": "Algebraic companion to Nonlinear orbital stability at a degenerate spectral threshold in a coupled Klein–Gordon system",
+  "creators": [
+    {
+      "name": "Sadahiro, Atsuo"
+    }
+  ],
+  "description": "<p>Selected finite algebraic verification scripts and certificates accompanying the manuscript by Atsuo Sadahiro (REL-P2, v1.0.0, 7 December 2026; Hexagon submission identifier 2612.00678). The release contains 133 finite checks with byte-identical certificates using Python and SymPy 1.14.0. It is not a machine-checked proof of the continuous theorems or independent external peer review. Generative AI was extensively used in development, drafting and computational checks. Historical priority is not established.</p>",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Klein–Gordon system",
+    "orbital stability",
+    "degenerate spectral threshold",
+    "algebraic verification",
+    "reproducibility"
+  ]
+}
