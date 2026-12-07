@@ -15,3 +15,5 @@ SHA-256 of the unmodified companion archive:
 ## License
 
 The companion software is licensed under MIT (see `LICENSE`). The manuscript is separate and its approved submission license is CC BY 4.0.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957669.svg)](https://doi.org/10.5281/zenodo.24957669)
